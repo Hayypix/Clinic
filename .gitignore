@@ -17,3 +17,8 @@
 *.sqlite
 *.sqlite3
 clinic.db
+
+dist/
+*.db-wal
+*.db-shm
+*.db-journal
